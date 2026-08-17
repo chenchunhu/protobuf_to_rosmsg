@@ -1,3 +1,5 @@
+
+
 该工具提供如下功能：
 
 - [x] 将rawmap转为rosbag；
@@ -59,7 +61,7 @@ message Message_MapLogData3D {
 进行转换时还需要设置imu与lidar的外参，输入激光的类型（input_lidar_type）。详情见./launch/convert_to_rawmap.launch文件。设置partial_convert_ratio参数可以转换rosbag的一部分。
 
 ```bash
-# 修改./launch/convert_to_rawmap.launch文件中的input_file_path与output_rawmao_path后，运行
+# 修改./launch/convert_to_rawmap.launch文件中的input_file_path与output_rawmap_path后，运行
 roslaunch rosmsg_converter convert_to_rawmap.launch
 ```
 
